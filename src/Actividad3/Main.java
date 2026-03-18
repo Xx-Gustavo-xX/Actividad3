@@ -1,5 +1,7 @@
 package Actividad3;
 
+
+
 public class Main {
 
 	public static void main(String[] args) {
@@ -22,14 +24,24 @@ public class Main {
 		System.out.println( persona2.isCasado() + "\n");
 		
 	
-		Persona persona3 = new Persona("Miguel", "Coca", "312342", 19, false);
+		Persona persona3 = new Persona(); 
+		persona3.setNombre("Sumi");
+		persona3.setApellido("Castro");
+		persona3.setNumeroDocumentoIdentidad("11992321123");
+		persona3.setEdad(19);
+		persona3.setCasado(false);
+		 
+		System.out.println("Datos persona 3: " );
+		persona3.mostrarDatos();
 		
-		System.out.println("Persona3: \n" + persona3.getNombre());
-		System.out.println( persona3.getApellido());
-		System.out.println( persona3.getNumeroDocumentoIdentidad());
-		System.out.println( persona3.getEdad());
-		System.out.println( persona3.isCasado() + "\n");
+		persona3.setNombre("Rinda");
+		persona3.setApellido("Gonzales");
+		persona3.setEdad(22);
+		persona3.setNumeroDocumentoIdentidad("1184792");
+		persona3.setCasado(true);
 		
+		System.err.println("Datos actualizados persona 3: ");
+		persona3.mostrarDatos();
 	}
 
 }

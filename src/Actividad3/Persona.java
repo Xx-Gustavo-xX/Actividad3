@@ -8,7 +8,7 @@ public class Persona {
 	int edad = 0;
 	boolean casado;
 	
-	public void Persona() {
+	public  Persona() {
 		
 	}
 
@@ -55,8 +55,19 @@ public class Persona {
 	public void setCasado(boolean casado) {
 		this.casado = casado;
 	}
+
+
+
+
+	public String datos() {
+		return " [nombre=" + nombre + ", apellido=" + apellido + ", numeroDocumentoIdentidad="
+				+ numeroDocumentoIdentidad + ", edad=" + edad + ", casado=" + casado + "]";
+	}
 	
-	
+	public void mostrarDatos() {
+		System.out.println(  datos());
+		
+	}
 	
 	
 	
